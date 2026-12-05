@@ -1,3 +1,3 @@
-git is awesome!
+ggit is awesome!
 new line
-expetiment with amend
+expetiment with amend.
